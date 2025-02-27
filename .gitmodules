@@ -1,11 +1,11 @@
 [submodule "PipePipeClient"]
 	path = PipePipeClient
-	url = https://github.com/InfinityLoop1308/PipePipeClient.git
+	url = https://codeberg.org/chr_56/PipePipeClient.git
 	branch = dev
 [submodule "PipePipeExtractor"]
 	path = PipePipeExtractor
-	url = https://github.com/InfinityLoop1308/PipePipeExtractor.git
-	branch = main
+	url = https://codeberg.org/chr_56/PipePipeExtractor.git
+	branch = dev
 [submodule "PipePipe.wiki"]
 	path = PipePipe.wiki
 	url = https://github.com/InfinityLoop1308/PipePipe.wiki.git
